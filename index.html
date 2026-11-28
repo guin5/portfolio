@@ -23,7 +23,7 @@
     <div class="section-nav-inner">
       <a href="#transmission" aria-current="location"><span>01</span> Transmission</a>
       <a href="#robot"><span>02</span> Robot</a>
-      <a href="#collection"><span>03</span> Collection geometry</a>
+      <a href="#mechanisms"><span>03</span> Robot details</a>
       <a href="#instrumentation"><span>04</span> Instrumentation</a>
     </div>
   </nav>
@@ -66,35 +66,76 @@
     <article class="page robot-page" id="robot" aria-labelledby="robot-title">
       <div class="page-content">
         <h2 class="page-title" id="robot-title">Autonomous robot</h2>
-        <p class="subtitle">Component design / FDM manufacturing / Robot assembly</p>
-        <p class="lead">I designed the rear tower, upper coin guide, and underbody scoopers for a team robot operating within a $120 budget, size and energy limits, and a 40-second autonomous run.</p>
-        <figure class="assembly-figure">
-          <div class="image-frame assembly-image"><img src="assets/robot-assembly.png" alt="Team robot CAD assembly with numbered callouts: 1 rear tower, 2 upper coin guide, 3 underbody scoopers" width="1232" height="1056" loading="lazy"></div>
-          <figcaption>1 Rear tower 2 Upper coin guide 3 Underbody scoopers. Assembly shown for context. Scoopers are mounted beneath the base. Wheels are omitted and were not my design.</figcaption>
-        </figure>
-        <section class="ruled-section">
-          <h3>Tower design: manufacturing constraints</h3>
-          <div class="columns">
-            <p>The studio imposed a five-hour print limit. I divided the tower into two sections and added cutouts to reduce the material and print time required for each section.</p>
-            <p>I connected the sections with separate pins. Pins projecting from a tower section would have formed cantilevers in the print orientation, requiring supports and increasing print time.</p>
-          </div>
-        </section>
+        <p class="subtitle">Mechatronics / SolidWorks / Design for manufacturing</p>
+        <p class="lead">I developed a passive collection and sorting mechanism that separated objects by shape and routed them through fold-out ramps. My SolidWorks work included the rear tower, upper coin guide, and underbody scoopers. I designed for FDM 3D printing and laser cutting and tracked component costs in a bill of materials for the $80 robot budget. I integrated motors, solenoids, limit switches, and spring-actuated mechanisms to sequence driving, object release, and deployment during a 40-second autonomous run. The numbered callouts identify parts I designed.</p>
+        <div class="columns assembly-gallery">
+          <figure>
+            <div class="image-frame assembly-image">
+              <div class="assembly-callouts front-left-callouts">
+                <img src="assets/robot-front-left.png" alt="Robot CAD assembly showing the motor, curved track, and chassis" width="1264" height="1241" loading="lazy">
+                <span class="assembly-marker tower-marker" aria-hidden="true">1</span>
+              </div>
+            </div>
+            <figcaption>
+              Front left
+              <ol class="assembly-legend">
+                <li>Rear tower</li>
+              </ol>
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="image-frame assembly-image"><img src="assets/robot-front-right.png" alt="Robot CAD assembly showing the frame, wheels, and extended chute" width="1594" height="1434" loading="lazy"></div>
+            <figcaption>Front right</figcaption>
+          </figure>
+          <figure>
+            <div class="image-frame assembly-image"><img src="assets/robot-rear-left.png" alt="Robot CAD assembly showing the rear drivetrain and side of the extended chute" width="1677" height="1319" loading="lazy"></div>
+            <figcaption>Rear left</figcaption>
+          </figure>
+          <figure>
+            <div class="image-frame assembly-image">
+              <div class="assembly-callouts rear-right-callouts">
+                <img src="assets/robot-rear-right.png" alt="Robot CAD assembly showing the rear frame, upper linkage, and chute outlet" width="1369" height="1566" loading="lazy">
+                <span class="assembly-marker release-marker" aria-hidden="true">2</span>
+                <span class="assembly-marker guide-marker" aria-hidden="true">3</span>
+                <span class="assembly-marker ramp-marker" aria-hidden="true">4</span>
+              </div>
+            </div>
+            <figcaption>
+              Rear right
+              <ol class="assembly-legend" start="2">
+                <li>Ball-release mechanism</li>
+                <li>Yellow guide</li>
+                <li>Black curved ramp</li>
+              </ol>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </article>
 
-    <article class="page collection-page" id="collection" aria-labelledby="collection-title">
+    <article class="page" id="mechanisms" aria-labelledby="mechanisms-title">
       <div class="page-content">
-        <h2 class="page-title" id="collection-title">Object collection geometry</h2>
-        <p class="subtitle">Autonomous robot / Clearance, stiffness, and retention</p>
-        <p class="lead">The upper guide and underbody scoopers use fixed geometry to interact with objects as the robot moves. Their shapes had to account for the surrounding hardware and the robot's direction of travel.</p>
-        <div class="columns collection-figures">
-          <figure><div class="image-frame guide-image"><img src="assets/upper-coin-guide.png" alt="Upper coin guide CAD detail showing the guide's shape and clearance in the team assembly" width="520" height="535" loading="lazy"></div><figcaption>Upper guide in the team assembly</figcaption></figure>
-          <figure><div class="image-frame scoop-image"><img src="assets/underbody-scoopers.png" alt="Two angled underbody scoopers mounted beneath the robot base" width="390" height="220" loading="lazy"></div><figcaption>Underbody scoopers mounted beneath the base</figcaption></figure>
-        </div>
-        <div class="columns ruled-section collection-copy">
-          <section><h3>Upper coin guide</h3><h4>Clearance and rigidity</h4><p>The guide had to just clear a rotating cylinder while remaining rigid enough to force coins down the chute. These requirements constrained its position and shape: it needed to avoid interference while maintaining contact with the objects it directed.</p><p>The guide feeds a downstream chute that sorts objects by size.</p></section>
-          <section><h3>Underbody scoopers</h3><h4>Pickup and retention on an incline</h4><p>I varied the scoop angle to meet two operating requirements: collect an object during approach and retain it when the robot reverses up an incline.</p><p>As the robot travels onto the incline, the scoop tilts relative to gravity. I accounted for this change when selecting the scoop angle so the same geometry could support both pickup and retention.</p></section>
-        </div>
+        <h2 class="page-title" id="mechanisms-title">Robot mechanism details</h2>
+        <section class="mechanism-detail">
+          <h3>Ball release</h3>
+          <figure>
+            <img class="ball-release-image" src="assets/robot-ball-release.png" alt="Two CAD views of the ball release show the swing gate closed with the plunger down and open after the plunger lifts" width="1328" height="640" loading="lazy">
+            <figcaption>The solenoid’s plunger holds the swing gate closed. When the limit switch triggers the solenoid, the plunger lifts and a rubber band pulls the gate open, letting the balls roll out.</figcaption>
+          </figure>
+        </section>
+        <section class="ruled-section">
+          <h3>Passive sorter</h3>
+          <div class="columns sorter-views">
+            <figure>
+              <div class="image-frame sorter-image"><img src="assets/robot-sorter-gem.png" alt="Red gem dropping through the opening in the sorter ramp" width="620" height="520" loading="lazy"></div>
+              <figcaption>The gem fits through the opening and drops into the lower chute.</figcaption>
+            </figure>
+            <figure>
+              <div class="image-frame sorter-image"><img src="assets/robot-sorter-coin.png" alt="Coin spanning the opening in the sorter ramp" width="808" height="746" loading="lazy"></div>
+              <figcaption>The coin spans the opening and continues down the upper ramp.</figcaption>
+            </figure>
+          </div>
+        </section>
       </div>
     </article>
 

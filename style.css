@@ -68,17 +68,36 @@ figcaption { margin-top: 10px; }
 .comparison-row { padding-bottom: 24px; }
 .comparison-row + .comparison-row { border-top: 1px solid var(--line); padding-top: 24px; }
 .transmission-image { height: 330px; }
-.assembly-figure { margin-top: 32px; }
-.assembly-image { width: 78%; height: 690px; margin-inline: auto; }
+.assembly-gallery { margin-top: 32px; }
+.assembly-image { aspect-ratio: 5 / 4; background: #fdfdfd; }
+.assembly-callouts { position: relative; height: 100%; max-width: 100%; }
+.front-left-callouts { aspect-ratio: 1264 / 1241; }
+.rear-right-callouts { aspect-ratio: 1369 / 1566; }
+.assembly-marker {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 1.75em;
+  height: 1.75em;
+  transform: translate(-50%, -50%);
+  border: 2px solid #24565a;
+  border-radius: 50%;
+  background: #fff;
+  color: #24565a;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+}
+.tower-marker { top: 61%; left: 43%; }
+.release-marker { top: 27%; left: 51%; }
+.guide-marker { top: 30%; left: 67%; }
+.ramp-marker { top: 47%; left: 43%; }
+.assembly-legend { margin: 4px 0 0; padding-inline-start: 1.5em; color: var(--ink); }
+.assembly-legend li::marker { color: var(--accent); font-weight: 600; }
 .ruled-section { border-top: 1px solid var(--line); padding-top: 32px; margin-top: 32px; }
-.collection-figures { margin-top: 70px; }
-.collection-figures figure { display: flex; flex-direction: column; justify-content: center; }
-.collection-figures figcaption { margin-top: auto; padding-top: 16px; }
-.guide-image { height: 425px; width: 82%; margin-inline: auto; }
-.scoop-image { height: 285px; }
-.collection-copy { padding-top: 38px; }
-.collection-copy h3 { margin-bottom: 24px; }
-.collection-copy p + p { margin-top: 58px; }
+.mechanism-detail { margin-top: 32px; }
+figure .ball-release-image { height: auto; }
+.sorter-image { aspect-ratio: 6 / 5; background: #fff; }
 .bench-figure { margin-top: 38px; }
 .bench-image { width: 67%; height: 525px; margin-inline: auto; }
 .research-detail { gap: 70px; }
@@ -116,12 +135,8 @@ figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .caption, figcaption { font-size: 14px; }
   .project-intro, .lead { margin-top: 32px; }
   .transmission-image { height: 240px; }
-  .assembly-image { height: 520px; width: 90%; }
-  .guide-image { height: 320px; width: 100%; }
-  .scoop-image { height: 220px; }
   .bench-image { height: 420px; width: 80%; }
   .mechanism-image { height: 280px; }
-  .collection-copy p + p { margin-top: 28px; }
   .page-footer { font-size: 12px; }
   .research-detail { gap: 28px; }
   h4 { font-size: 18px; }
@@ -141,12 +156,6 @@ figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .comparison-headings, .comparison-row .columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
   .comparison-headings h2 { font-size: 12px; }
   .transmission-image { height: auto; aspect-ratio: 475 / 407; }
-  .assembly-image { width: 100%; height: auto; aspect-ratio: 1232 / 1056; }
-  .collection-figures { margin-top: 36px; }
-  .guide-image { height: 340px; }
-  .scoop-image { height: 240px; }
-  .collection-copy h3 { margin-bottom: 14px; }
-  .collection-copy h4 { margin-bottom: 16px; }
   .bench-image { width: 100%; height: auto; aspect-ratio: 4 / 3; }
   .mechanism-image { height: auto; aspect-ratio: 3416 / 3469; }
   .advisor { padding-top: 28px; }
@@ -184,13 +193,13 @@ figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .comparison-row { padding-bottom: 4mm; }
   .comparison-row + .comparison-row { padding-top: 4mm; }
   .transmission-image { height: 62mm; }
-  .assembly-figure { margin-top: 6mm; }
-  .assembly-image { height: 134mm; }
+  .assembly-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5mm 10mm; margin-top: 6mm; }
+  .assembly-image { height: 62mm; }
+  .assembly-marker { font-size: 8pt; border-width: 1pt; }
   .ruled-section { margin-top: 6mm; padding-top: 6mm; }
-  .collection-figures { margin-top: 14mm; }
-  .guide-image { height: 82mm; }
-  .scoop-image { height: 55mm; }
-  .collection-copy p + p { margin-top: 12mm; }
+  .mechanism-detail { margin-top: 6mm; }
+  .sorter-views { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sorter-image { height: 70mm; }
   .bench-figure { margin-top: 8mm; }
   .bench-image { height: 100mm; }
   .mechanism-image { height: 67mm; }
