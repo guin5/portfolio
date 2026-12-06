@@ -58,16 +58,18 @@ h1, .page-title { font-family: 'Instrument Serif', 'Times New Roman', serif; fon
 h2:not(.page-title), h3 { color: var(--accent); text-transform: uppercase; font-size: 18px; line-height: 1.4; font-weight: 600; margin-bottom: 18px; }
 h4 { font-size: 21px; font-weight: 600; line-height: 1.35; margin-bottom: 22px; }
 .columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; }
-.project-intro, .lead { margin-top: 46px; }
+.project-intro, .composites-intro { margin-top: 46px; }
 .caption, figcaption { color: var(--muted); font-size: 18px; line-height: 1.4; }
 figcaption { margin-top: 10px; }
-.model-note { margin-top: 12px; }
 .comparison { margin-top: 22px; border-top: 1px solid var(--line); }
 .comparison-headings { padding-top: 30px; }
 .comparison-headings h2 { margin-bottom: 12px; }
 .comparison-row { padding-bottom: 24px; }
 .comparison-row + .comparison-row { border-top: 1px solid var(--line); padding-top: 24px; }
 .transmission-image { height: 330px; }
+.composites-pair { margin-top: 22px; }
+.composites-image { aspect-ratio: 4 / 3; }
+.composites-wing-image { aspect-ratio: 3 / 4; width: min(100%, 420px); }
 .assembly-gallery { margin-top: 32px; }
 .assembly-image { aspect-ratio: 5 / 4; background: #fdfdfd; }
 .assembly-callouts { position: relative; height: 100%; max-width: 100%; }
@@ -98,12 +100,8 @@ figcaption { margin-top: 10px; }
 .mechanism-detail { margin-top: 32px; }
 figure .ball-release-image { height: auto; }
 .sorter-image { aspect-ratio: 6 / 5; background: #fff; }
-.bench-figure { margin-top: 38px; }
-.bench-image { width: 67%; height: 525px; margin-inline: auto; }
-.research-detail { gap: 70px; }
-.mechanism-image { height: 350px; }
-.research-copy { display: flex; flex-direction: column; }
-.advisor { margin-top: auto; padding-top: 40px; }
+.robot-part-details ul { margin: 0; padding-inline-start: 1.25em; }
+.robot-part-details li + li { margin-top: 0.65em; }
 .page-footer { margin-top: auto; padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .page-content + .page-footer { margin-top: auto; }
 .page-content { padding-bottom: 70px; }
@@ -133,12 +131,9 @@ figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .subtitle, h2:not(.page-title), h3 { font-size: 14px; }
   .columns { gap: 28px; }
   .caption, figcaption { font-size: 14px; }
-  .project-intro, .lead { margin-top: 32px; }
+  .project-intro, .composites-intro { margin-top: 32px; }
   .transmission-image { height: 240px; }
-  .bench-image { height: 420px; width: 80%; }
-  .mechanism-image { height: 280px; }
   .page-footer { font-size: 12px; }
-  .research-detail { gap: 28px; }
   h4 { font-size: 18px; }
 }
 
@@ -153,12 +148,9 @@ figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
   h1, .page-title { font-size: 48px; letter-spacing: -.5px; }
   .columns { grid-template-columns: 1fr; gap: 28px; }
   .project-intro h2 { margin-bottom: 10px; }
-  .comparison-headings, .comparison-row .columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .comparison-headings, .comparison-row .columns, .composites-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
   .comparison-headings h2 { font-size: 12px; }
   .transmission-image { height: auto; aspect-ratio: 475 / 407; }
-  .bench-image { width: 100%; height: auto; aspect-ratio: 4 / 3; }
-  .mechanism-image { height: auto; aspect-ratio: 3416 / 3469; }
-  .advisor { padding-top: 28px; }
   .page-footer { gap: 16px; font-size: 11px; }
   .theme-toggle { bottom: 12px; right: 12px; padding: 11px; }
   .theme-toggle span { display: none; }
@@ -184,7 +176,7 @@ figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .subtitle, h2:not(.page-title), h3 { font-size: 10pt; }
   .subtitle { margin-top: 3mm; }
   .columns { gap: 10mm; }
-  .project-intro, .lead { margin-top: 9mm; }
+  .project-intro, .composites-intro { margin-top: 9mm; }
   .caption, figcaption { font-size: 9pt; }
   h4 { font-size: 12pt; margin-bottom: 4mm; }
   h2:not(.page-title), h3 { margin-bottom: 4mm; }
@@ -193,16 +185,17 @@ figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .comparison-row { padding-bottom: 4mm; }
   .comparison-row + .comparison-row { padding-top: 4mm; }
   .transmission-image { height: 62mm; }
+  .composites-pair { margin-top: 4mm; }
+  .composites-image { height: 43mm; }
+  .composites-wing-image { width: 100%; height: 64mm; }
   .assembly-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5mm 10mm; margin-top: 6mm; }
-  .assembly-image { height: 62mm; }
+  .assembly-image { height: 54mm; }
   .assembly-marker { font-size: 8pt; border-width: 1pt; }
   .ruled-section { margin-top: 6mm; padding-top: 6mm; }
   .mechanism-detail { margin-top: 6mm; }
   .sorter-views { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .sorter-image { height: 70mm; }
-  .bench-figure { margin-top: 8mm; }
-  .bench-image { height: 100mm; }
-  .mechanism-image { height: 67mm; }
+  .sorter-image { height: 55mm; }
+  figure .ball-release-image { height: 72mm; }
   .page-footer { font-size: 8pt; padding-top: 4mm; }
   .theme-toggle, .skip-link { display: none; }
   a { text-decoration: none; }

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Gideon Said's engineering portfolio: scan-based CAD reconstruction, autonomous robot design, and pile-driving instrumentation at Georgia Tech.">
+  <meta name="description" content="Gideon Said's mechanical engineering portfolio featuring transmission reverse engineering, fiberglass fabrication, and autonomous robot mechanisms.">
   <meta name="theme-color" content="#ffffff">
   <title>Gideon Said | Engineering Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -22,9 +22,9 @@
   <nav class="section-nav" aria-label="Portfolio sections">
     <div class="section-nav-inner">
       <a href="#transmission" aria-current="location"><span>01</span> Transmission</a>
-      <a href="#robot"><span>02</span> Robot</a>
-      <a href="#mechanisms"><span>03</span> Robot details</a>
-      <a href="#instrumentation"><span>04</span> Instrumentation</a>
+      <a href="#composites"><span>02</span> Composites</a>
+      <a href="#robot"><span>03</span> Robot</a>
+      <a href="#mechanisms"><span>04</span> Robot details</a>
     </div>
   </nav>
   <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" hidden>
@@ -39,10 +39,9 @@
         <h1 id="transmission-title">Jetta transmission</h1>
         <p class="subtitle">Wreck Racing / Scan-based CAD reconstruction / Autodesk Fusion 360</p>
         <div class="columns project-intro">
-          <section><h2>Project objective</h2><p>Create a CAD representation of transmission geometry from a 3D scan for integration into a twin-engine Volkswagen Jetta.</p></section>
-          <section><h2>My contribution</h2><p>I used the scan as a reference to reconstruct transmission components in Fusion 360. The comparison shows the scan beside the completed simplified model.</p></section>
+          <section><h2>Project objective</h2><p>Give Wreck Racing an editable transmission model for checking packaging and planning integration in the twin-engine Volkswagen Jetta assembly. The 40-person team worked within a $2,000 total vehicle budget.</p></section>
+          <section><h2>My contribution</h2><p>I reverse engineered the Jetta transmission from complex 3D scan data in Autodesk Fusion 360. I retained the overall housing geometry and relevant openings and protrusions, simplifying surface detail to provide an editable alternative to inserting the STL scan directly into the vehicle assembly.</p></section>
         </div>
-        <p class="caption model-note">The model simplifies surface detail while retaining the overall housing form and selected openings and protrusions visible in the scan.</p>
         <div class="comparison">
           <div class="columns comparison-headings"><h2>Reference scan</h2><h2>Simplified CAD model</h2></div>
           <figure class="comparison-row">
@@ -63,11 +62,58 @@
       </div>
     </article>
 
+    <article class="page" id="composites" aria-labelledby="composites-title">
+      <div class="page-content">
+        <h2 class="page-title" id="composites-title">Fiberglass Rear Wing</h2>
+        <p class="subtitle">Wreck Racing / Composites Subteam / Wet layup</p>
+        <p class="composites-intro">In my first year on Wreck Racing, I worked on the Composites Subteam, manufacturing lightweight fiberglass aerodynamic components for a $2,000 competition vehicle.</p>
+        <section class="ruled-section">
+          <h3>Hood tooling and installation</h3>
+          <p>I helped build the CNC-machined foam mold and lay up the fiberglass for the new hood.</p>
+          <div class="columns composites-pair">
+            <figure>
+              <div class="image-frame composites-image"><img src="assets/composites-hood-cad.png" alt="CAD model of the hood with a raised central profile" width="1672" height="941" loading="lazy"></div>
+              <figcaption>Hood CAD model</figcaption>
+            </figure>
+            <figure>
+              <div class="image-frame composites-image"><img src="assets/composites-hood-mold.png" alt="Pink foam hood mold with visible machining passes" width="493" height="428" loading="lazy"></div>
+              <figcaption>CNC-machined foam mold</figcaption>
+            </figure>
+          </div>
+          <div class="columns composites-pair">
+            <figure>
+              <div class="image-frame composites-image"><img src="assets/composites-before-hood.png" alt="Competition car on track before the new hood was installed" width="426" height="300" loading="lazy"></div>
+              <figcaption>Before the new hood</figcaption>
+            </figure>
+            <figure>
+              <div class="image-frame composites-image"><img src="assets/composites-after-hood.png" alt="Competition car on track with the new hood installed" width="1591" height="989" loading="lazy"></div>
+              <figcaption>After installation</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="ruled-section">
+          <h3>Rear wing fabrication</h3>
+          <div class="columns">
+            <p>I fabricated the fiberglass rear wing by wet layup within a $40 budget. I tested different combinations of fiberglass layup, resin, and hardener to compare strength and surface finish. I balanced material cost, weight, strength, and ease of fabrication.</p>
+            <figure>
+              <div class="image-frame composites-wing-image"><img src="assets/composites-rear-wing.png" alt="Finished fiberglass rear wing with striped endplates mounted on a car" width="1086" height="1448" loading="lazy"></div>
+              <figcaption>Finished fiberglass rear wing</figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+    </article>
+
     <article class="page robot-page" id="robot" aria-labelledby="robot-title">
       <div class="page-content">
         <h2 class="page-title" id="robot-title">Autonomous robot</h2>
         <p class="subtitle">Mechatronics / SolidWorks / Design for manufacturing</p>
-        <p class="lead">I developed a passive collection and sorting mechanism that separated objects by shape and routed them through fold-out ramps. My SolidWorks work included the rear tower, upper coin guide, and underbody scoopers. I designed for FDM 3D printing and laser cutting and tracked component costs in a bill of materials for the $80 robot budget. I integrated motors, solenoids, limit switches, and spring-actuated mechanisms to sequence driving, object release, and deployment during a 40-second autonomous run. The numbered callouts identify parts I designed.</p>
+        <div class="columns project-intro">
+          <section><h3>Project objective</h3><p>Our four-person engineering team designed a robot to collect, sort, and route game objects during a 40-second autonomous run.</p></section>
+          <section><h3>My contributions</h3><p>I developed a passive mechanism that sorted objects by geometry and routed them through fold-out ramps. I integrated motors, solenoids, limit switches, and spring-actuated mechanisms to sequence driving, object release, and deployment. The numbered callouts identify parts I designed.</p></section>
+          <section><h3>Team design decisions</h3><p>We used a House of Quality to evaluate competing mechanism designs against project requirements and voted to select concepts. We resolved design disagreements through discussion and compromise.</p></section>
+          <section><h3>Manufacturing constraints</h3><p>I applied design for manufacturing in SolidWorks for FDM 3D printing and laser cutting. I tracked component costs in a bill of materials to keep the robot within its $80 budget.</p></section>
+        </div>
         <div class="columns assembly-gallery">
           <figure>
             <div class="image-frame assembly-image">
@@ -78,7 +124,7 @@
             </div>
             <figcaption>
               Front left
-              <ol class="assembly-legend">
+              <ol class="assembly-legend" aria-label="Parts I designed">
                 <li>Rear tower</li>
               </ol>
             </figcaption>
@@ -102,7 +148,7 @@
             </div>
             <figcaption>
               Rear right
-              <ol class="assembly-legend" start="2">
+              <ol class="assembly-legend" start="2" aria-label="Parts I designed">
                 <li>Ball-release mechanism</li>
                 <li>Yellow guide</li>
                 <li>Black curved ramp</li>
@@ -136,21 +182,17 @@
             </figure>
           </div>
         </section>
+        <section class="ruled-section robot-part-details">
+          <h3>Component design</h3>
+          <ul>
+            <li><strong>Rear tower.</strong> I designed a two-part FDM-printed tower with cutouts to meet a five-hour printing limit. Separate joining pins avoided the need for supports under pins projecting from the tower.</li>
+            <li><strong>Coin guide.</strong> I designed a rigid guide that cleared a rotating cylinder and directed coins into a size-sorting chute.</li>
+            <li><strong>Underbody scoopers.</strong> I iterated the scoop angles to collect an object and retain it while the robot reversed up an incline.</li>
+          </ul>
+        </section>
       </div>
     </article>
 
-    <article class="page research-page" id="instrumentation" aria-labelledby="research-title">
-      <div class="page-content">
-        <h2 class="page-title" id="research-title">Pile-driving instrumentation</h2>
-        <p class="subtitle">Subsurface Processes Laboratory / Force measurement / Arduino</p>
-        <p class="lead">My research examines how driving frequency and mechanism angle affect pile-driving performance. I instrumented a stepper-motor-driven piston setup with a load cell and Arduino-based data acquisition to measure force.</p>
-        <figure class="bench-figure"><div class="image-frame bench-image"><img src="assets/research-bench.jpg" alt="Research bench with stepper-driven mechanism, Arduino, power supply, and test instruments" width="1536" height="1152" loading="lazy"></div><figcaption>Research bench: stepper-driven mechanism, Arduino, power supply, and test instruments.</figcaption></figure>
-        <div class="columns ruled-section research-detail">
-          <figure><div class="image-frame mechanism-image"><img src="assets/setup.jpg" alt="Instrumentation setup with stepper motor, linkage, load cell, Arduino, and power supply" width="3416" height="3469" loading="lazy"></div><figcaption>Motor, linkage, and load cell</figcaption></figure>
-          <section class="research-copy"><h3>Instrumentation and testing</h3><p>I collect and compare force measurements at different driving frequencies to assess how motor speed affects pile penetration. The broader study also considers mechanism angle as a process variable.</p><p class="caption advisor">Advisor: Sheng Dai, Ph.D., P.E.</p></section>
-        </div>
-      </div>
-    </article>
   </main>
   <footer class="page-footer site-footer"><div><p>Georgia Institute of Technology | BS Mechanical Engineering</p><a href="mailto:gideonesaid@gmail.com">gideonesaid@gmail.com</a></div><a href="#transmission">Back to top ↑</a></footer>
 </body>
