@@ -73,7 +73,6 @@ figcaption { margin-top: 10px; }
 .assembly-gallery { margin-top: 32px; }
 .assembly-image { aspect-ratio: 5 / 4; background: #fdfdfd; }
 .assembly-callouts { position: relative; height: 100%; max-width: 100%; }
-.front-left-callouts { aspect-ratio: 1264 / 1241; }
 .rear-right-callouts { aspect-ratio: 1369 / 1566; }
 .assembly-marker {
   position: absolute;
@@ -90,7 +89,6 @@ figcaption { margin-top: 10px; }
   font-weight: 600;
   line-height: 1;
 }
-.tower-marker { top: 61%; left: 43%; }
 .release-marker { top: 27%; left: 51%; }
 .guide-marker { top: 30%; left: 67%; }
 .ramp-marker { top: 47%; left: 43%; }
@@ -100,8 +98,6 @@ figcaption { margin-top: 10px; }
 .mechanism-detail { margin-top: 32px; }
 figure .ball-release-image { height: auto; }
 .sorter-image { aspect-ratio: 6 / 5; background: #fff; }
-.robot-part-details ul { margin: 0; padding-inline-start: 1.25em; }
-.robot-part-details li + li { margin-top: 0.65em; }
 .page-footer { margin-top: auto; padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .page-content + .page-footer { margin-top: auto; }
 .page-content { padding-bottom: 70px; }
